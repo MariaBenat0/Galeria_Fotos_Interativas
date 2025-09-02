@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Imagens Interativa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="galeria">
+            <h1>Galeria de Imagens Interativa</h1>
+            <p>clique em uma miniatura para exibir a imagem ou use os botões para navegar.</p>
+
+            <div class="imagem-display">
+                <img id="imagem-display" src="https://www.receitasdecomidas.com.br/wp-content/uploads/2019/08/receitas-de-doces-Pudim-de-micro-ondas.jpg" alt="Imagem 1">
+            </div>
+
+            <div class="miniaturas-com-botoes">
+                <div class="botoes-navegacao">
+                    <button onclick="mudarImagem(-1)">&#10094; Anterior</button>
+                </div>
+
+                <div class="miniaturas">
+                    <img class="miniatura" src="https://s2-receitas.glbimg.com/2cnKTPKv-X9EXGrwRcH264nioDs=/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_1f540e0b94d8437dbbc39d567a1dee68/internal_photos/bs/2025/7/a/jwmNsPTP2mFc47s4L0tg/bife-ao-molho-acebolado-com-tomate.jpg" alt="Imagem 1" onclick="trocarImagem('https://s2-receitas.glbimg.com/2cnKTPKv-X9EXGrwRcH264nioDs=/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_1f540e0b94d8437dbbc39d567a1dee68/internal_photos/bs/2025/7/a/jwmNsPTP2mFc47s4L0tg/bife-ao-molho-acebolado-com-tomate.jpg')">
+                    <img class="miniatura" src="https://gourmetjr.com.br/wp-content/uploads/2018/03/JPEG-image-B6230B799E47-1_1170x600_acf_cropped_490x292_acf_cropped-1280x720.jpeg" alt="Imagem 2" onclick="trocarImagem('https://gourmetjr.com.br/wp-content/uploads/2018/03/JPEG-image-B6230B799E47-1_1170x600_acf_cropped_490x292_acf_cropped-1280x720.jpeg')">
+                    <img class="miniatura" src="https://conteudo.imguol.com.br/c/entretenimento/ee/2017/12/15/prato-saudavel-arroz-feijao-salada-frango-1513356794627_v2_450x450.jpg" alt="Imagem 3" onclick="trocarImagem('https://conteudo.imguol.com.br/c/entretenimento/ee/2017/12/15/prato-saudavel-arroz-feijao-salada-frango-1513356794627_v2_450x450.jpg')">
+                    <img class="miniatura" src="https://blog-parceiros.ifood.com.br/wp-content/uploads/2025/04/pratos-de-comida-chique.jpg" alt="Imagem 4" onclick="trocarImagem('https://blog-parceiros.ifood.com.br/wp-content/uploads/2025/04/pratos-de-comida-chique.jpg')">
+                    <img class="miniatura" src="https://www.receitasdecomidas.com.br/wp-content/uploads/2019/08/receitas-de-doces-Pudim-de-micro-ondas.jpg" alt="Imagem 5" onclick="trocarImagem('https://www.receitasdecomidas.com.br/wp-content/uploads/2019/08/receitas-de-doces-Pudim-de-micro-ondas.jpg')">
+                </div>
+
+                <div class="botoes-navegacao">
+                    <button onclick="mudarImagem(1)">Próxima &#10095;</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
